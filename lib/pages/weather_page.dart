@@ -19,7 +19,7 @@ class _WeatherPageState extends State<WeatherPage> {
   static const _animLoading = 'assets/loading.json'; // <— your new loader
 
   // Weather service
-  final String apiKey = 'b8ffdf5945d950994297010b955ffbcd';
+  final String apiKey = 'Open_Weather_API_Key';
   late final WeatherService _svc = WeatherService(apiKey);
 
   Weather? _weather;
@@ -178,3 +178,4 @@ class _WeatherPageState extends State<WeatherPage> {
     );
   }
 }
+
